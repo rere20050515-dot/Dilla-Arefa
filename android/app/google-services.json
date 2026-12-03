@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "376174296532",
+    "project_id": "toko-inventaris-app-a4c33",
+    "storage_bucket": "toko-inventaris-app-a4c33.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:376174296532:android:6e4e1c8e45d2ca21832a41",
+        "android_client_info": {
+          "package_name": "com.example.latihan_pert3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhUa5KzQWrxL0EqLCXUfeS5y-FpjEkxUw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
